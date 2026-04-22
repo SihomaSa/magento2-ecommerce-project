@@ -1,0 +1,27 @@
+# Magento 2
+/magento2/
+/vendor/
+
+# Environment
+.env
+.env.local
+app/etc/env.php
+
+# Generated
+generated/
+pub/static/
+pub/media/catalog/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+var/log/
+var/report/
